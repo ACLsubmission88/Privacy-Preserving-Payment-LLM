@@ -1,0 +1,16 @@
+# New example configuration, not a historical inference record.
+model_name_or_path: Qwen/Qwen3-4B-Instruct-2507
+adapter_name_or_path: REPLACE_WITH_VERIFIED_ADAPTER_PATH
+stage: sft
+finetuning_type: lora
+do_predict: true
+predict_with_generate: true
+eval_dataset: payment_plain_test
+dataset_dir: data
+template: qwen3_nothink
+cutoff_len: 2048
+per_device_eval_batch_size: 1
+max_new_tokens: 8
+do_sample: false
+bf16: true
+output_dir: saves/table2_reproduction/predict_plain
