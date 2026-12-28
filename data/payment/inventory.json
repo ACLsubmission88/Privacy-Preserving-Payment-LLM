@@ -1,0 +1,47 @@
+[
+  {
+    "source": "train(20261223-081405).json",
+    "count": 48000,
+    "labels": {
+      "1": 24000,
+      "0": 24000
+    },
+    "sha256": "0c06fbc1fbfa9b39f1c064ecdd9d23e0bb262dda47114be6b91ecb16abf6b8f7"
+  },
+  {
+    "source": "test(4).json",
+    "count": 6000,
+    "labels": {
+      "0": 3000,
+      "1": 3000
+    },
+    "sha256": "d5400752384a8d0290f4896c9b545979c23df81dbe0ebaa1fde7d5d5db8eb947"
+  },
+  {
+    "source": "S-FF3-1_train.json",
+    "count": 48000,
+    "labels": {
+      "1": 24000,
+      "0": 24000
+    },
+    "sha256": "b653b379db85b428a2ce654ac5987cffb11bd0f576f5a7bb6b7506c71b6978c6"
+  },
+  {
+    "source": "S-FF3-1_dev.json",
+    "count": 6000,
+    "labels": {
+      "0": 3000,
+      "1": 3000
+    },
+    "sha256": "6edb9fb87ecd7e207247d857af684718cbd9b155cf3d68941ba3bb41dcb9e732"
+  },
+  {
+    "source": "S-FF3-1_test.json",
+    "count": 6000,
+    "labels": {
+      "0": 3000,
+      "1": 3000
+    },
+    "sha256": "1f89681e69609409d2ef99875e5aa8ca7319f314b2583267dcd0d0bbb3a50b7c"
+  }
+]
