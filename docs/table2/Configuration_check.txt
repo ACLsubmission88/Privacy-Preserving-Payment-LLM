@@ -1,0 +1,1 @@
+All four YAML files parsed successfully. All fields are identical except dataset, eval_dataset and output_dir. This is a static consistency check, not a training run. Reference metrics are transcribed from the paper, not measured by these configurations. Original checkpoint selection and prediction-to-XML mapping remain unverified.

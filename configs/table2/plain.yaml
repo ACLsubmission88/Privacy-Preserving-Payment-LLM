@@ -1,0 +1,36 @@
+# Proposed reproduction configuration; not an original training record.
+# Dataset aliases must be registered in dataset_info.json.
+model_name_or_path: Qwen/Qwen3-4B-Instruct-2507
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_rank: 16
+lora_alpha: 32
+lora_dropout: 0
+lora_target: q_proj,k_proj,v_proj,o_proj,gate_proj,up_proj,down_proj
+template: qwen3_nothink
+cutoff_len: 2048
+bf16: true
+per_device_train_batch_size: 1
+num_train_epochs: 20
+learning_rate: 5.0e-05
+gradient_accumulation_steps: 8
+eval_strategy: steps
+eval_steps: 100
+save_strategy: steps
+save_steps: 100
+per_device_eval_batch_size: 1
+lr_scheduler_type: cosine
+warmup_steps: 0
+optim: adamw_torch
+seed: 42
+logging_steps: 5
+load_best_model_at_end: true
+metric_for_best_model: eval_loss
+greater_is_better: false
+dataset_dir: data
+trust_remote_code: true
+report_to: none
+dataset: payment_plain_train
+eval_dataset: payment_plain_dev
+output_dir: saves/table2_reproduction/plain
